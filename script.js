@@ -101,12 +101,24 @@ document.querySelectorAll('[data-plan]').forEach((a) => {
   a.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
 });
 
-/* ---------- WhatsApp flotante: se oculta en Contacto (ya hay formulario) ---------- */
+/* ---------- WhatsApp flotante: se oculta en Contacto (la sección ya tiene sus accesos a WhatsApp) ---------- */
 const waFloat = document.getElementById('wa-float');
 waFloat.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent('Hola! Quiero info para probar una clase.')}`;
 new IntersectionObserver(([en]) => {
   waFloat.classList.toggle('is-hidden', en.isIntersecting);
-}, { threshold: 0.3 }).observe(document.getElementById('form'));
+}, { rootMargin: '0px 0px -35% 0px' }).observe(document.getElementById('contacto'));
+
+/* ---------- Copiar dirección ---------- */
+const copyBtn = document.getElementById('copy-address');
+copyBtn.addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(copyBtn.dataset.address);
+    copyBtn.textContent = '¡Copiada!';
+  } catch {
+    copyBtn.textContent = copyBtn.dataset.address;
+  }
+  setTimeout(() => { copyBtn.textContent = 'Copiar dirección'; }, 2000);
+});
 
 /* ---------- Formulario → WhatsApp ---------- */
 document.getElementById('form').addEventListener('submit', (e) => {

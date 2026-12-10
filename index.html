@@ -154,7 +154,7 @@
 
   <section id="contacto" class="section">
     <div class="container">
-      <p class="eyebrow">Encontranos</p>
+      <p class="eyebrow">Ubicación</p>
       <h2 class="h2">Dónde estamos</h2>
 
       <div class="location">
@@ -164,8 +164,8 @@
               <span class="info__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
               <div>
                 <span class="info__label">Dirección</span>
-                <span class="info__value">Las Heras 6635</span>
-                <span class="info__sub">Santa Fe de la Vera Cruz, Santa Fe (S3006KCF)</span>
+                <a class="info__value" href="https://www.google.com/maps/search/?api=1&amp;query=-31.608207,-60.6890497" target="_blank" rel="noopener">Las Heras 6635</a>
+                <span class="info__sub">Santa Fe capital · <button type="button" class="copy-btn" id="copy-address" data-address="Las Heras 6635, Santa Fe">Copiar dirección</button></span>
               </div>
             </li>
             <li class="info">
@@ -191,14 +191,16 @@
               </div>
             </li>
           </ul>
-          <a class="btn btn--ghost location__btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=-31.608207,-60.6890497" target="_blank" rel="noopener">Cómo llegar →</a>
           <figure class="location__facade">
             <img src="assets/fachada.jpg" alt="Fachada del box en Las Heras 6635" loading="lazy">
             <figcaption>Buscá esta fachada</figcaption>
           </figure>
         </div>
-        <div class="location__map">
-          <iframe title="Mapa: 21-15-9 VQN, Las Heras 6635, Santa Fe" src="https://maps.google.com/maps?q=Las%20Heras%206635%2C%20Santa%20Fe%20de%20la%20Vera%20Cruz%2C%20Santa%20Fe&amp;ll=-31.608207,-60.6890497&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <div class="location__mapcol">
+          <div class="location__map">
+            <iframe title="Mapa: 21-15-9 VQN, Las Heras 6635, Santa Fe" src="https://maps.google.com/maps?q=Las%20Heras%206635%2C%20Santa%20Fe%20de%20la%20Vera%20Cruz%2C%20Santa%20Fe&amp;ll=-31.608207,-60.6890497&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+          <a class="btn btn--block location__btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=-31.608207,-60.6890497" target="_blank" rel="noopener">Cómo llegar · abrir en Maps</a>
         </div>
       </div>
     </div>
